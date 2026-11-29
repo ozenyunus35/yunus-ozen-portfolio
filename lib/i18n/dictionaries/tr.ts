@@ -213,7 +213,7 @@ export const dictionaryTr = {
       headline: "İşe alımcıların sorduğu sorular.",
       items: [
         { q: "Hangi rolleri arıyorsun?", a: "Software, AI ve Product Engineer rolleri; uzaktan, hibrit veya ofiste." },
-        { q: "Nerede çalışabilirsin?", a: "Antalya veya İzmir'de ofisten ya da hibrit (İzmir'de yaşıyorum, Antalya'ya taşınmaya hazırım), Türkiye'deki firmalarla uzaktan." },
+        { q: "Nerede çalışabilirsin?", a: "Ofisten, hibrit veya uzaktan; Türkiye'deki firmalarla çalışabilirim." },
         { q: "Ne zaman mezun oluyorsun?", a: "Fırat Üniversitesi Yazılım Mühendisliği son sınıf öğrencisiyim, 2027'de mezun oluyorum." },
         { q: "Hangi teknolojileri kullanıyorsun?", a: "Arayüz için TypeScript, React ve Next.js; arkada PostgreSQL veya MongoDB ile Node.js, Python, Kotlin ve Spring Boot; mobil için Flutter." },
         { q: "İşinde yapay zekâyı nasıl kullanıyorsun?", a: "Claude Code ve LLM API'leri gibi yapay zekâ araçlarını araştırma ve gereksinimlerden koda, testlere ve yayına kadar tüm süreçte kullanıyorum." },
@@ -322,7 +322,7 @@ export const dictionaryTr = {
     sectionLabel: "İletişim",
     headline: ["Hadi", "konuşalım."],
     intro:
-      "Software, AI ve Product Engineer rollerine açığım: Antalya veya İzmir'de ofisten ya da hibrit (İzmir'de yaşıyorum, Antalya'ya taşınmaya hazırım), Türkiye genelinde uzaktan. En hızlı ulaşım e-posta veya LinkedIn.",
+      "Software, AI ve Product Engineer rollerine açığım: ofisten, hibrit veya uzaktan, Türkiye'deki firmalarla. En hızlı ulaşım e-posta veya LinkedIn.",
     actions: {
       email: "E-posta",
       linkedin: "LinkedIn",

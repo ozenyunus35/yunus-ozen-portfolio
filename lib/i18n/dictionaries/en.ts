@@ -213,7 +213,7 @@ export const dictionaryEn = {
       headline: "Questions recruiters ask.",
       items: [
         { q: "What roles are you looking for?", a: "Software, AI and Product Engineer roles, remote, hybrid or on-site." },
-        { q: "Where can you work?", a: "On-site or hybrid in Antalya or İzmir (I live in İzmir and am ready to move to Antalya), or remote for companies anywhere in Türkiye." },
+        { q: "Where can you work?", a: "On-site, hybrid or remote, for companies across Türkiye." },
         { q: "When do you graduate?", a: "I'm a final-year Software Engineering student at Fırat University, graduating in 2027." },
         { q: "What is your stack?", a: "TypeScript, React and Next.js for the interface; Node.js, Python, Kotlin and Spring Boot with PostgreSQL or MongoDB behind it; Flutter for mobile." },
         { q: "How do you use AI in your work?", a: "I use AI tools such as Claude Code and LLM APIs across the whole cycle, from research and specs to code, tests and release." },
@@ -322,7 +322,7 @@ export const dictionaryEn = {
     sectionLabel: "Contact",
     headline: ["Let's", "talk."],
     intro:
-      "Open to Software, AI and Product Engineer roles: on-site or hybrid in Antalya or İzmir (I live in İzmir and am ready to move to Antalya), or remote anywhere in Türkiye. The fastest way to reach me is email or LinkedIn.",
+      "Open to Software, AI and Product Engineer roles: on-site, hybrid or remote, for companies across Türkiye. The fastest way to reach me is email or LinkedIn.",
     actions: {
       email: "Email",
       linkedin: "LinkedIn",
