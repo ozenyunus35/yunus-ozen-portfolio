@@ -376,7 +376,7 @@ export const dictionaryTr = {
         title: "NASA Space Apps Challenge",
         context: "Elazığ",
         description:
-          "Innosoft ekibiyle Elazığ birinciliği: 48 saatte Flutter uygulaması Wink to the Future'ı geliştirdik.",
+          "Kurduğum Innosoft ekibiyle Elazığ birinciliği: 48 saatte Flutter uygulaması Wink to the Future'ı geliştirdik.",
         type: "event" as const,
         href: "https://github.com/ozenyunus35/WINK-TO-THE-FUTURE-INNOSOFT",
       },
@@ -386,7 +386,7 @@ export const dictionaryTr = {
         title: "Intellium Academy",
         context: "Yazılım Mühendisliği Stajyeri · Ekip Lideri",
         description:
-          "Şirketin iç portalını (React, .NET 8, PostgreSQL) geliştiren 7 kişilik ekibe liderlik ediyorum: planlama, kod incelemesi ve sürümler. Ön ve arka uçta 24 değişiklik yayına aldım; izin bakiyeleri ve onaylı Scrum görev akışından yetkilendirme ve belge erişimi güvenliğine kadar.",
+          "Şirketin iç portalını (React, .NET 8, PostgreSQL) geliştiren 7 kişilik ekibe liderlik ediyorum: planlama, kod incelemesi ve sürümler. Ön ve arka uçta pek çok özelliği yayına aldım; izin bakiyeleri ve onaylı Scrum görev akışından yetkilendirme ve belge erişimi güvenliğine kadar.",
         type: "work" as const,
       },
       {
@@ -528,7 +528,7 @@ export const dictionaryTr = {
     year: "2022",
     location: "Elazığ",
     description:
-      "NASA Uluslararası Space Apps Challenge 2022 Elazığ etabında Innosoft ekibiyle birinci olduk. 48 saatte Flutter uygulaması Wink to the Future'ı geliştirdik.",
+      "NASA Uluslararası Space Apps Challenge 2022 Elazığ etabında kurduğum Innosoft ekibiyle birinci olduk. 48 saatte Flutter uygulaması Wink to the Future'ı geliştirdik.",
     githubLinkLabel: "Proje Deposunu Gör",
   },
 

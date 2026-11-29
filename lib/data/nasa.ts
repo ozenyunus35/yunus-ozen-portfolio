@@ -9,7 +9,7 @@ export const nasaContent = {
   github: "https://github.com/ozenyunus35/WINK-TO-THE-FUTURE-INNOSOFT",
   projectName: "WINK TO THE FUTURE INNOSOFT",
   description:
-    "1st place in the Elazığ round of the NASA International Space Apps Challenge 2022 with team Innosoft. We built Wink to the Future, a Flutter app, in 48 hours.",
+    "1st place in the Elazığ round of the NASA International Space Apps Challenge 2022 with Innosoft, the team I founded. We built Wink to the Future, a Flutter app, in 48 hours.",
   participationLabel: "Hackathon Winner",
   githubLinkLabel: "View Project Repository",
 } as const;

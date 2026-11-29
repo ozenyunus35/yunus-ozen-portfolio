@@ -376,7 +376,7 @@ export const dictionaryEn = {
         title: "NASA Space Apps Challenge",
         context: "Elazığ",
         description:
-          "1st place in Elazığ with team Innosoft: built Wink to the Future, a Flutter app, in 48 hours.",
+          "1st place in Elazığ with Innosoft, the team I founded: built Wink to the Future, a Flutter app, in 48 hours.",
         type: "event" as const,
         href: "https://github.com/ozenyunus35/WINK-TO-THE-FUTURE-INNOSOFT",
       },
@@ -386,7 +386,7 @@ export const dictionaryEn = {
         title: "Intellium Academy",
         context: "Software Engineering Intern · Team Lead",
         description:
-          "Leading a 7-person team on the company's internal portal (React, .NET 8, PostgreSQL): planning, code review and releases. Shipped 24 merged changes across frontend and backend, from leave balances and an approval-based Scrum board flow to authorization and document-access hardening.",
+          "Leading a 7-person team on the company's internal portal (React, .NET 8, PostgreSQL): planning, code review and releases. Shipped features across frontend and backend, from leave balances and an approval-based Scrum board flow to authorization and document-access hardening.",
         type: "work" as const,
       },
       {
@@ -528,7 +528,7 @@ export const dictionaryEn = {
     year: "2022",
     location: "Elazığ",
     description:
-      "1st place in the Elazığ round of the NASA International Space Apps Challenge 2022 with team Innosoft. We built Wink to the Future, a Flutter app, in 48 hours.",
+      "1st place in the Elazığ round of the NASA International Space Apps Challenge 2022 with Innosoft, the team I founded. We built Wink to the Future, a Flutter app, in 48 hours.",
     githubLinkLabel: "View Project Repository",
   },
 
