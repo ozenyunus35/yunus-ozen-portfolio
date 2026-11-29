@@ -67,6 +67,12 @@ export const PROJECT_MEDIA: Record<string, ProjectMedia> = {
     demo: "https://ozenyunus35.github.io/lead-scraper/",
     source: "https://github.com/ozenyunus35/lead-scraper",
   },
+  "nova-doner-kofte": {
+    image: "/projects/nova-doner-kofte.webp",
+    demo: "https://www.novadonerkofte.com",
+    source: "https://github.com/ozenyunus35/nova-doner-kofte-case-study",
+    live: true,
+  },
   "tavuk-da-tavuk": {
     image: "/projects/tavuk-da-tavuk.webp",
     demo: "https://www.tavukdatavukelazig.com",

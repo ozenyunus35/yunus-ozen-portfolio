@@ -14,5 +14,6 @@ export const PROJECT_CATEGORY_MAP: Record<string, ProjectCategory[]> = {
   "atlas-portal": ["web"],
   "pdf-to-excel": ["automation", "web"],
   "lead-scraper": ["automation"],
+  "nova-doner-kofte": ["web"],
   "tavuk-da-tavuk": ["web"],
 };

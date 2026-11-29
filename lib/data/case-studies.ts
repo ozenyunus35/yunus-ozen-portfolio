@@ -2,7 +2,7 @@ import type { Locale } from "@/lib/i18n/config";
 
 /**
  * Case-study sections for each project page. Everything here comes from the project's own README and code;
- * the two client projects (Bi-Sevk, Tavuk da Tavuk) only restate what their summaries already say.
+ * the client projects (Bi-Sevk, Tavuk da Tavuk, NOVA) only restate what their summaries already say.
  * Gallery images are the screenshots from each repository's docs/ folder.
  */
 
@@ -20,6 +20,53 @@ export type CaseStudy = {
 const g = (name: string, caption: Text, w = 1600, h = 1000, phone = false) => ({ src: `/projects/gallery/${name}.jpg`, w, h, caption, phone });
 
 export const CASE_STUDIES: Record<string, CaseStudy> = {
+  "nova-doner-kofte": {
+    problem: {
+      en: "A döner and köfte restaurant in Elazığ had its menu only on a printed brochure and on delivery apps. Prices change often, guests at the table wanted to see the menu on their phones, and the owner needed to update prices, products and photos without calling a developer each time.",
+      tr: "Elazığ'daki bir döner ve köfte restoranının menüsü yalnızca basılı broşürde ve paket servis uygulamalarındaydı. Fiyatlar sık değişiyor, masadaki müşteriler menüyü telefonda görmek istiyor, işletme sahibi de fiyat, ürün ve görselleri her seferinde bir geliştiriciyi aramadan güncellemek istiyordu.",
+    },
+    approach: {
+      en: "A Next.js site on Vercel with Supabase for the database, sign-in and image storage. Row-level security lets only listed admin accounts change the menu, while everyone can read it. The menu from the brochure is also kept in the code as seed data, so the site still opens if the database is unreachable. Pages refresh from Supabase every five minutes and right after an edit in the panel.",
+      tr: "Vercel'de çalışan bir Next.js sitesi; veritabanı, giriş ve görsel deposu için Supabase. Satır düzeyi güvenlik sayesinde menüyü herkes okuyabilir, ama yalnızca yetkili yönetici hesapları değiştirebilir. Broşürdeki menü kodda başlangıç verisi olarak da durur; veritabanına ulaşılamazsa site yine açılır. Sayfalar beş dakikada bir ve panelde yapılan her değişiklikten hemen sonra Supabase'den tazelenir.",
+    },
+    features: {
+      en: [
+        "Home page with featured menus, opening hours with a live open/closed badge, the address on a map and the order lines.",
+        "Phone-first QR menu: 9 categories and 47 products with photos and prices, search and sticky category tabs.",
+        "Admin panel: edit prices, products, photos and categories, choose what the home page features and hide items without deleting them.",
+        "Contact details, hours and order links edited from the panel and shown across the site.",
+        "Table QR codes generated in the panel, ready to print.",
+        "Email and password sign-in for the owner; only accounts on the admin list can change the menu.",
+      ],
+      tr: [
+        "Öne çıkan menüler, canlı açık/kapalı rozetli çalışma saatleri, haritada adres ve sipariş hatlarıyla ana sayfa.",
+        "Telefona göre tasarlanmış QR menü: görselli ve fiyatlı 9 kategori, 47 ürün, arama ve yapışkan kategori sekmeleri.",
+        "Yönetim paneli: fiyat, ürün, görsel ve kategori düzenleme, ana sayfada gösterilecekleri seçme, ürünleri silmeden gizleme.",
+        "Panelden düzenlenen ve sitenin her yerinde görünen iletişim bilgileri, saatler ve sipariş bağlantıları.",
+        "Panelde üretilen, basılmaya hazır masa QR kodları.",
+        "İşletme sahibi için e-posta ve şifreyle giriş; menüyü yalnızca yönetici listesindeki hesaplar değiştirebilir.",
+      ],
+    },
+    quality: {
+      en: [
+        "In daily use at novadonerkofte.com since November 2026.",
+        "Row-level security policies on every table and on the image bucket.",
+        "Works without the database: falls back to the brochure menu kept in the code.",
+      ],
+      tr: [
+        "Kasım 2026'dan beri novadonerkofte.com adresinde her gün kullanılıyor.",
+        "Her tabloda ve görsel deposunda satır düzeyi güvenlik kuralları.",
+        "Veritabanı olmadan da çalışır: koddaki broşür menüsüne geri döner.",
+      ],
+    },
+    gallery: [
+      g("nova-home", { en: "Home page with the featured menu and today's hours", tr: "Öne çıkan menü ve bugünkü saatlerle ana sayfa" }),
+      g("nova-menu", { en: "Menu with popular items, search and categories", tr: "Popüler ürünler, arama ve kategorilerle menü" }),
+      g("nova-about", { en: "About page", tr: "Hakkımızda sayfası" }),
+      g("nova-mobile", { en: "QR menu on a phone", tr: "Telefonda QR menü" }, 640, 1299, true),
+      g("nova-home-mobile", { en: "Home page on a phone", tr: "Telefonda ana sayfa" }, 640, 1299, true),
+    ],
+  },
   telve: {
     problem: {
       en: "A small coffee roaster sells to two kinds of buyers: people ordering a bag of Turkish coffee, and cafés, hotels and shops asking for kilo prices or their own label. Marketplace stores handle the first badly and the second not at all, and the owner still needs one place to see orders, stock and quote requests.",

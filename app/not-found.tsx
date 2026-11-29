@@ -22,11 +22,11 @@ export default function NotFound() {
           The link may be old or mistyped. · Bağlantı eski ya da hatalı yazılmış olabilir.
         </p>
         <div className="mt-9 flex flex-wrap gap-3">
-          <Link href="/en/" className="btn-primary">
-            Home (English)
-          </Link>
-          <Link href="/tr/" className="btn-ghost">
+          <Link href="/tr/" className="btn-primary">
             Ana sayfa (Türkçe)
+          </Link>
+          <Link href="/en/" className="btn-ghost">
+            Home (English)
           </Link>
         </div>
       </div>

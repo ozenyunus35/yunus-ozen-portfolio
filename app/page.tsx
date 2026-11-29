@@ -17,7 +17,7 @@ export const metadata: Metadata = createPageMetadata(
 );
 
 /**
- * The root shows the English home straight away instead of a "Redirecting…"
+ * The root shows the Turkish home straight away instead of a "Redirecting…"
  * page. Visitors who picked Turkish before are sent on before the first paint.
  */
 const rememberLocale = `try{var l=localStorage.getItem("NEXT_LOCALE");if(l&&l!=="${defaultLocale}"&&/^(tr|en)$/.test(l))location.replace("${withBasePath("/")}"+l+"/")}catch(e){}`;

@@ -29,6 +29,10 @@ export const PROJECT_DATE_RANGES = {
     start: { month: 11, year: 2026, day: 1 },
     end: { month: 11, year: 2026 },
   },
+  "nova-doner-kofte": {
+    start: { month: 10, year: 2026, day: 31 },
+    end: { month: 11, year: 2026 },
+  },
   "tavuk-da-tavuk": {
     start: { month: 3, year: 2026 },
     end: { month: 3, year: 2026 },
