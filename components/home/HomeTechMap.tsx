@@ -22,7 +22,7 @@ export function HomeTechMap() {
 
   return (
     <section id="tech" className="theme-void overflow-hidden py-[var(--space-xl)]">
-      <div className="container-editorial grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
+      <div className="container-editorial grid grid-cols-1 items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
         <ScrollReveal>
           <SectionLabel number="04" label={tech.sectionLabel} />
           <h2 className="text-section font-display mt-6 max-w-xl">{tech.headline}</h2>

@@ -73,7 +73,7 @@ export function ContactClosing() {
           <ScrollReveal>
             <SectionLabel number="01" label={dict.inner.channels} />
           </ScrollReveal>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" role="list">
+          <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" role="list">
             {links.map((link, i) => {
               const Icon = getLinkIcon(link.label, dict.contact.actions);
               return (
@@ -104,7 +104,7 @@ export function ContactClosing() {
       </section>
 
       <section className="theme-void py-[var(--space-xl)]">
-        <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <ScrollReveal>
             <SectionLabel number="02" label={dict.inner.compose.title} />
           </ScrollReveal>

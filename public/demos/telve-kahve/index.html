@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#141110">
 <title>Telve Kahve Evi</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141110'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23c9a874'%3ET%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Siparişe göre kavrulan Türk kahvesi, filtre kahve ve espresso. Perakende, toptan satış ve fason üretim.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,6 +44,7 @@ p{margin:0 0 1em}
 .btn.sm{min-height:40px;padding:0 18px;font-size:11px}
 .btn.block{width:100%}
 .btn .ico{width:17px;height:17px}
+input{text-overflow:ellipsis}
 input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);background:#fff;font-size:16px;border-radius:0;transition:border .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
 select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23857a70' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
 input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(168,131,79,.15)}
@@ -113,6 +115,7 @@ nav.mn.shut li.has .mega{opacity:0!important;visibility:hidden!important;transfo
 .mobimg span{position:absolute;z-index:1;left:12px;bottom:10px;color:#fff;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
 .ci{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center;animation:fade .35s}
 .ci img{width:76px;height:76px;object-fit:cover;background:var(--cream)}
+.ci>div>span{display:block;margin-top:2px}
 .ci b{font-family:'Cormorant Garamond';font-size:19px;font-weight:600;display:block;line-height:1.2}
 .qty{display:inline-flex;align-items:center;border:1px solid var(--line);height:38px;background:#fff}
 .qty button{width:36px;height:100%;border:0;background:none;cursor:pointer;font-size:16px;transition:background .2s}.qty button:hover{background:var(--cream)}.qty span{min-width:28px;text-align:center;font-weight:600;font-size:14px}
@@ -145,7 +148,8 @@ nav.mn.shut li.has .mega{opacity:0!important;visibility:hidden!important;transfo
 .slide.on .cap>*:nth-child(2){transition-delay:.15s}.slide.on .cap>*:nth-child(3){transition-delay:.3s}.slide.on .cap>*:nth-child(4){transition-delay:.45s}
 .slide h1{font-size:clamp(36px,5.6vw,72px);font-weight:400;margin:.25em 0 .3em}
 .slide p{font-size:clamp(15px,1.4vw,17px);color:#e9dfd2;max-width:46ch}
-.slide .ey{color:var(--gold2)}
+.slide .ey{color:var(--gold2);font-weight:700;text-shadow:0 1px 10px rgba(12,8,5,.85),0 0 2px rgba(12,8,5,.6)}
+.slide h1,.slide p{text-shadow:0 2px 24px rgba(12,8,5,.45)}
 .hnav{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:52px;height:52px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.15);color:#fff;cursor:pointer;display:grid;place-items:center;transition:.25s;backdrop-filter:blur(4px)}
 .hnav:hover{background:#fff;color:var(--black)}.hnav.p{left:24px}.hnav.n{right:24px}
 .dots{position:absolute;z-index:5;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:10px}
@@ -191,10 +195,11 @@ nav.mn.shut li.has .mega{opacity:0!important;visibility:hidden!important;transfo
 @media(max-width:760px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}}
 .pc{position:relative;display:flex;flex-direction:column;height:100%}
 .pc .im{position:relative;aspect-ratio:1/1;overflow:hidden;background:#efe6da;display:block}
-.pc .im img{mix-blend-mode:multiply;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pc .im img.m[src*="img/p"]{mix-blend-mode:multiply}
 .pc .im img.h{opacity:0}
 @media(hover:hover){.pc:hover .im img.h{opacity:1;transform:scale(1.05)}
-.pc:hover .im img.m{transform:scale(1.05)}}
+.pc:hover .im img.m{opacity:0;transform:scale(1.05)}}
 .badges{position:absolute;z-index:2;top:12px;left:12px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;pointer-events:none}
 .bdg{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:5px 9px;background:#fff;color:var(--ink);line-height:1.2}
 .bdg.d{background:var(--red);color:#fff}.bdg.n{background:var(--black);color:#fff}
@@ -316,15 +321,17 @@ footer.ft{background:var(--black);color:#cfc3b5;font-size:14px}
  .flt .fh::before{content:"";position:absolute;top:6px;left:50%;width:40px;height:4px;border-radius:2px;background:var(--line);transform:translateX(-50%)}
  .flt .fapply{display:flex;position:sticky;bottom:0}}
 @media(max-width:600px){.ltop select{max-width:58vw}}
+.pag[hidden]{display:none!important}
 .pag{display:flex;justify-content:center;gap:8px;margin-top:48px}.pag span{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);font-size:14px;cursor:pointer;transition:.2s}.pag span:hover{border-color:var(--ink)}.pag span.on{background:var(--black);color:#fff;border-color:var(--black)}
 /* product detail */
 .pd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:start}
 .gl{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;position:sticky;top:130px}
 .gl .th{display:flex;flex-direction:column;gap:10px}
 .gl .th button{border:1px solid transparent;padding:0;cursor:pointer;background:#efe6da;opacity:.55;transition:.25s}.gl .th button:hover{opacity:1}.gl .th button.on{border-color:var(--gold);opacity:1}
-.gl .th img{aspect-ratio:1/1;object-fit:cover;mix-blend-mode:multiply}
+.gl .th img{aspect-ratio:1/1;object-fit:cover}.gl .th img[src*="img/p"]{mix-blend-mode:multiply}
 .zoom{position:relative;overflow:hidden;aspect-ratio:1/1;background:#efe6da;cursor:zoom-in}
-.zoom img{mix-blend-mode:multiply;width:100%;height:100%;object-fit:cover;transition:transform .2s ease-out,opacity .2s}
+.zoom img[src*="img/p"]{mix-blend-mode:multiply}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .2s ease-out,opacity .2s}
 .gdots{display:none}
 @media(max-width:900px){.pd{grid-template-columns:1fr;gap:24px}.gl{position:static;grid-template-columns:1fr}.gl .th{display:none}
  .zoom{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:default;margin-inline:calc(-1 * max(4vw,16px))}.zoom::-webkit-scrollbar{display:none}.zoom img{scroll-snap-align:start;aspect-ratio:1/1;transform:none!important}
@@ -407,18 +414,21 @@ input.bad,select.bad,textarea.bad{border-color:var(--red);animation:shake .35s}
 .mdl.show{transform:translate(-50%,-50%);opacity:1;visibility:visible}
 .mdl .x{position:absolute;top:10px;right:10px;z-index:3;background:#fff}
 @media(max-width:600px){.mdl{left:0;right:0;top:auto;bottom:0;width:100%;max-height:90vh;transform:translateY(100%);border-radius:16px 16px 0 0;padding-bottom:var(--sb)}.mdl.show{transform:none}}
-.qvw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pw{display:block;background:#efe6da;flex:none;overflow:hidden}.pw img[src*="img/p"]{mix-blend-mode:multiply}
+.qvw .pw{display:flex}.qvw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .qvw img{width:100%;height:100%;object-fit:cover;min-height:320px}
 .qvw .pi{padding:clamp(22px,3vw,44px)}
 @media(max-width:700px){.qvw{grid-template-columns:1fr}.qvw img{aspect-ratio:1/1;min-height:0}}
-#toast{position:fixed;z-index:95;right:20px;top:20px;background:#fff;box-shadow:0 20px 40px -16px rgba(0,0,0,.35);display:flex;gap:14px;align-items:center;padding:12px 18px 12px 12px;width:min(380px,calc(100% - 32px));transform:translateX(calc(100% + 40px));transition:.45s cubic-bezier(.2,.8,.2,1);border-left:3px solid var(--gold)}
+#toast{position:fixed;z-index:95;right:20px;top:128px;background:#fff;box-shadow:0 20px 40px -16px rgba(0,0,0,.35);display:flex;gap:14px;align-items:center;padding:12px 18px 12px 12px;width:min(380px,calc(100% - 32px));transform:translateX(calc(100% + 40px));transition:.45s cubic-bezier(.2,.8,.2,1);border-left:3px solid var(--gold)}
 #toast{visibility:hidden}#toast.show{transform:none;visibility:visible}#toast img{width:52px;height:52px;object-fit:cover;flex:none}#toast img[hidden]{display:none}#toast b{display:block;font-size:14px}#toast span{font-size:13px;color:var(--mute)}
 #toast .ti{width:40px;height:40px;border-radius:50%;background:var(--cream);display:grid;place-items:center;color:var(--gold);flex:none}
-@media(max-width:600px){#toast{right:16px;top:auto;bottom:calc(76px + var(--sb));transform:translateY(calc(100% + 120px))}#toast.show{transform:none}}
+@media(max-width:1060px){#toast{top:84px}}
+@media(min-width:601px){body.lock #toast{right:auto;left:20px;top:auto;bottom:20px;transform:translateY(calc(100% + 40px))}body.lock #toast.show{transform:none}}
+@media(max-width:600px){body.lock #toast{top:12px;bottom:auto;transform:translateY(-160%)}body.lock #toast.show{transform:none}#toast{right:16px;top:auto;bottom:calc(76px + var(--sb));transform:translateY(calc(100% + 120px))}#toast.show{transform:none}}
 .totop{position:fixed;right:20px;bottom:20px;z-index:30;width:48px;height:48px;background:var(--black);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transition:.3s}
 .totop:hover{background:var(--gold)}
 .totop.show{opacity:1;visibility:visible}
-.demo{position:fixed;left:20px;bottom:20px;z-index:30;background:var(--gold);color:#fff;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:12px 16px;box-shadow:var(--sh);transition:background .25s}
+.demo{position:fixed;left:0;bottom:96px;z-index:30;background:var(--gold);color:#fff;font-size:10px;line-height:1;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:16px 7px;writing-mode:vertical-rl;transform:rotate(180deg);box-shadow:var(--sh);transition:background .25s,padding .25s;white-space:nowrap}
 .demo:hover{background:var(--black)}
 /* mobile bottom bar */
 .mbar{display:none}
@@ -429,7 +439,7 @@ input.bad,select.bad,textarea.bad{border-color:var(--red);animation:shake .35s}
  .mbar .on{color:var(--ink)}.mbar .on::before{content:"";position:absolute;top:0;left:30%;right:30%;height:2px;background:var(--gold)}
  .mbar .cnt{position:absolute;top:8px;left:calc(50% + 4px);background:var(--gold);color:#fff;font-size:9px;font-weight:700;min-width:16px;height:16px;border-radius:8px;display:grid;place-items:center;padding:0 4px}
  body{padding-bottom:calc(60px + var(--sb))}body.v-urun{padding-bottom:calc(70px + var(--sb))}body.v-urun .mbar{display:none}
- .demo{display:none}.totop{right:14px;bottom:calc(74px + var(--sb));width:42px;height:42px}
+ .demo{display:none}.totop{right:10px;bottom:calc(72px + var(--sb));width:38px;height:38px;background:rgba(20,17,16,.78)}
  body.v-urun .totop{bottom:calc(84px + var(--sb))}}
 /* account */
 .udot{position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%;background:#4fb37a;border:2px solid var(--black);display:none}.udot.on{display:block}
@@ -805,8 +815,8 @@ table.at{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
   <section class="news sec"><div class="wrap rv"><span class="ey">Bülten</span><h2>İlk siparişinize %10 indirim</h2><p style="color:var(--mute)">Yeni kavrumlar, kampanyalar ve demleme rehberleri için bültenimize katılın.</p><form id="newsForm" novalidate><input type="email" required placeholder="E-posta adresiniz" aria-label="E-posta"><button class="btn" type="submit">Abone Ol</button></form></div></section>
 
   <section><div class="gal">
-    <a href="#home" data-a="noop"><img src="img/g1.jpg" alt="Kumda Türk kahvesi" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
-    <a href="#home" data-a="noop"><img src="img/g2.jpg" alt="Ocakta cezve" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
+    <a href="#home" data-a="noop"><img src="img/g1.jpg" alt="Tepside cezve ve fincanlar" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
+    <a href="#home" data-a="noop"><img src="img/g2.jpg" alt="Bakır cezvede Türk kahvesi" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
     <a href="#home" data-a="noop"><img src="img/g3.jpg" alt="Cezveden fincana kahve" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
     <a href="#home" data-a="noop"><img src="img/g4.jpg" alt="Geleneksel servis" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
     <a href="#home" data-a="noop"><img src="img/g5.jpg" alt="Bakır cezve" loading="lazy"><svg class="ico"><use href="#i-insta"/></svg></a>
@@ -1123,7 +1133,7 @@ function renderList(){
   $('#lsCount').textContent=l.length+' ürün';$('#fApply').textContent=l.length+' Ürünü Göster';
   const ch=[];if(fCat!=='all')ch.push(['cat',CATS[fCat]]);if(mx<1300)ch.push(['price',fmt(mx)+"'ye kadar"]);rs.forEach(r=>ch.push(['roast:'+r,r+' kavrum']));if(deal)ch.push(['deal','İndirimdekiler']);
   $('#achips').innerHTML=ch.map(([k,v])=>`<button data-a="rmf" data-k="${esc(k)}">${esc(v)}<svg class="ico" style="width:13px;height:13px"><use href="#i-x"/></svg></button>`).join('');
-  $('#lsGrid').innerHTML=l.map(card).join('')||'<p style="grid-column:1/-1;text-align:center;color:var(--mute);padding:60px 0">Seçtiğiniz filtrelere uygun ürün bulunamadı.<br><button class="btn line sm" data-a="fclear" style="margin-top:16px">Filtreleri Temizle</button></p>';
+  $('#lsGrid').innerHTML=l.map(card).join('')||'<p style="grid-column:1/-1;text-align:center;color:var(--mute);padding:60px 0">Seçtiğiniz filtrelere uygun ürün bulunamadı.<br><button class="btn line sm" data-a="fclear" style="margin-top:16px">Filtreleri Temizle</button></p>';const pg=$('#lsGrid').parentNode.querySelector('.pag');if(pg)pg.hidden=!l.length;
 }
 
 /* ---------- product detail ---------- */
@@ -1147,7 +1157,7 @@ function renderProduct(id){
   z.onmousemove=e=>{if(mob()||matchMedia('(max-width:900px)').matches)return;const r=z.getBoundingClientRect();zi.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`;zi.style.transform='scale(1.8)'};z.onmouseleave=()=>{zi.style.transform=''};
   z.onscroll=()=>{const i=Math.round(z.scrollLeft/z.clientWidth);$$('#gdots i').forEach((d,k)=>d.classList.toggle('on',k===i))};
   const tr=$('#relTrack');tr.innerHTML=live().filter(x=>x.id!==p.id&&(x.cat===p.cat||x.tag==='best')).slice(0,8).map(card).join('');tr.scrollLeft=0;requestAnimationFrame(()=>carSync(tr));
-  $('#sbuy').innerHTML=`<img src="${esc(p.img)}" alt=""><div><b>${esc(p.name)}</b><span id="sbP">${fmt(p.price)}</span></div><button class="btn gold" data-a="addpd" data-id="${esc(p.id)}">Sepete Ekle</button>`;
+  $('#sbuy').innerHTML=`<span class="pw"><img src="${esc(p.img)}" alt=""></span><div><b>${esc(p.name)}</b><span id="sbP">${fmt(p.price)}</span></div><button class="btn gold" data-a="addpd" data-id="${esc(p.id)}">Sepete Ekle</button>`;
 }
 function pdPrice(){const p=prod(pdId);if(!p)return;const m=sized(p)?SIZES[pdSel.size][1]:1;$('#pdPrice').textContent=fmt(p.price*m*pdSel.qty);const sb=$('#sbP');if(sb)sb.textContent=fmt(p.price*m*pdSel.qty)}
 
@@ -1168,14 +1178,14 @@ function renderCart(){
   const t=totals(),left=S.settings.free-(t.sub-t.disc);
   $('#cartD').innerHTML=`<div class="sh"><h3>Sepetim <span style="font-family:Montserrat;font-size:14px;color:var(--mute)">(${cartQty()})</span></h3><button class="ib" data-a="close" aria-label="Kapat"><svg class="ico"><use href="#i-x"/></svg></button></div>
   ${S.cart.length?`<div style="padding:14px 20px;border-bottom:1px solid var(--line);font-size:13px;flex:none">${left>0?`Ücretsiz kargo için <b>${fmt(left)}</b> daha ekleyin`:'<b style="color:var(--ok)">Kargonuz ücretsiz!</b>'}<div class="pbar"><i style="width:${Math.min(100,(t.sub-t.disc)/S.settings.free*100)}%"></i></div></div>`:''}
-  <div class="sb">${S.cart.map((c,i)=>{const p=prod(c.id)||{name:'Ürün',img:''};return `<div class="ci"><img src="${esc(p.img)}" alt=""><div><b>${esc(p.name)}</b><span style="font-size:12px;color:var(--mute)">${esc([c.size,c.grind].filter(Boolean).join(' · '))}</span><div style="margin-top:8px" class="qty"><button data-a="cq" data-i="${i}" data-d="-1" aria-label="Azalt">−</button><span>${c.qty}</span><button data-a="cq" data-i="${i}" data-d="1" aria-label="Artır">+</button></div></div><div style="text-align:right;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end"><b style="font-family:Montserrat;font-size:14px;white-space:nowrap">${fmt(c.price*c.qty)}</b><button class="link" data-a="crm" data-i="${i}">Kaldır</button></div></div>`}).join('')||`<div style="text-align:center;padding:64px 0"><svg class="ico" style="width:54px;height:54px;color:var(--line);margin:0 auto 14px"><use href="#i-bag"/></svg><p style="color:var(--mute)">Sepetiniz henüz boş.</p><a class="btn" href="#urunler" data-cat="all">Alışverişe Başla</a></div>`}</div>
+  <div class="sb">${S.cart.map((c,i)=>{const p=prod(c.id)||{name:'Ürün',img:''};return `<div class="ci"><span class="pw"><img src="${esc(p.img)}" alt=""></span><div><b>${esc(p.name)}</b><span style="font-size:12px;color:var(--mute)">${esc([c.size,c.grind].filter(Boolean).join(' · '))}</span><div style="margin-top:8px" class="qty"><button data-a="cq" data-i="${i}" data-d="-1" aria-label="Azalt">−</button><span>${c.qty}</span><button data-a="cq" data-i="${i}" data-d="1" aria-label="Artır">+</button></div></div><div style="text-align:right;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end"><b style="font-family:Montserrat;font-size:14px;white-space:nowrap">${fmt(c.price*c.qty)}</b><button class="link" data-a="crm" data-i="${i}">Kaldır</button></div></div>`}).join('')||`<div style="text-align:center;padding:64px 0"><svg class="ico" style="width:54px;height:54px;color:var(--line);margin:0 auto 14px"><use href="#i-bag"/></svg><p style="color:var(--mute)">Sepetiniz henüz boş.</p><a class="btn" href="#urunler" data-cat="all">Alışverişe Başla</a></div>`}</div>
   ${S.cart.length?`<div class="sf"><div style="display:flex"><input id="cpIn" placeholder="İndirim kodu" value="${esc(S.coupon||'')}" aria-label="İndirim kodu" style="min-height:44px;border-right:0"><button class="btn sm" data-a="coupon" style="min-height:44px">Uygula</button></div>
   <div class="trow"><span>Ara toplam</span><span>${fmt(t.sub)}</span></div>${t.disc?`<div class="trow" style="color:var(--ok)"><span>İndirim (${esc(t.cp.code)})</span><span>−${fmt(t.disc)}</span></div>`:''}<div class="trow"><span>Kargo</span><span>${t.ship?fmt(t.ship):'Ücretsiz'}</span></div><div class="trow big"><span>Toplam</span><span>${fmt(t.total)}</span></div>
   <a class="btn gold block" href="#odeme">Güvenli Ödeme</a></div>`:''}`;
 }
 function renderSum(){
   const t=totals();
-  $('#sumL').innerHTML=S.cart.length?S.cart.map(c=>{const p=prod(c.id)||{};return `<div class="ci" style="grid-template-columns:60px minmax(0,1fr) auto"><img src="${esc(p.img)}" alt="" style="width:60px;height:60px"><div><b style="font-size:17px">${esc(p.name)}</b><span style="font-size:12px;color:var(--mute)">${esc(c.size)} × ${c.qty}</span></div><b style="font-family:Montserrat;font-size:14px;white-space:nowrap">${fmt(c.price*c.qty)}</b></div>`}).join('')+`<div style="display:grid;gap:8px;margin-top:16px"><div class="trow"><span>Ara toplam</span><span>${fmt(t.sub)}</span></div>${t.disc?`<div class="trow" style="color:var(--ok)"><span>İndirim</span><span>−${fmt(t.disc)}</span></div>`:''}<div class="trow"><span>Kargo</span><span>${t.ship?fmt(t.ship):'Ücretsiz'}</span></div><div class="trow big" style="border-top:1px solid var(--line);padding-top:10px"><span>Toplam</span><span>${fmt(t.total)}</span></div></div>`:'<p style="color:var(--mute)">Sepetiniz boş. <a href="#urunler" data-cat="all" style="text-decoration:underline">Ürünlere göz atın</a></p>';
+  $('#sumL').innerHTML=S.cart.length?S.cart.map(c=>{const p=prod(c.id)||{};return `<div class="ci" style="grid-template-columns:60px minmax(0,1fr) auto"><span class="pw"><img src="${esc(p.img)}" alt="" style="width:60px;height:60px"></span><div><b style="font-size:17px">${esc(p.name)}</b><span style="font-size:12px;color:var(--mute)">${esc(c.size)} × ${c.qty}</span></div><b style="font-family:Montserrat;font-size:14px;white-space:nowrap">${fmt(c.price*c.qty)}</b></div>`}).join('')+`<div style="display:grid;gap:8px;margin-top:16px"><div class="trow"><span>Ara toplam</span><span>${fmt(t.sub)}</span></div>${t.disc?`<div class="trow" style="color:var(--ok)"><span>İndirim</span><span>−${fmt(t.disc)}</span></div>`:''}<div class="trow"><span>Kargo</span><span>${t.ship?fmt(t.ship):'Ücretsiz'}</span></div><div class="trow big" style="border-top:1px solid var(--line);padding-top:10px"><span>Toplam</span><span>${fmt(t.total)}</span></div></div>`:'<p style="color:var(--mute)">Sepetiniz boş. <a href="#urunler" data-cat="all" style="text-decoration:underline">Ürünlere göz atın</a></p>';
 }
 
 /* ---------- overlays ---------- */
@@ -1184,8 +1194,8 @@ function openSide(id){closeAll(true);$('#'+id).classList.add('show');$('#ov').cl
 function closeAll(keep){OVS.forEach(i=>{const e=$('#'+i);if(e)e.classList.remove('show')});$$('.dd.show').forEach(d=>d.classList.remove('show'));const as=$('.pnl-side');if(as)as.classList.remove('show');if(!keep){$('#ov').classList.remove('show');unlock()}}
 function modal(html){closeAll(true);const m=$('#mdl');m.oninput=null;m.onchange=null;m.innerHTML=`<button class="ib x" data-a="close" aria-label="Kapat"><svg class="ico"><use href="#i-x"/></svg></button>`+html;m.classList.add('show');$('#ov').classList.add('show');m.scrollTop=0;lock()}
 let tT;function toast(img,t,s){const ti=$('#tImg');if(img){ti.src=img;ti.hidden=false;$('#tIco').style.display='none'}else{ti.hidden=true;$('#tIco').style.display=''}$('#tT').textContent=t;$('#tS').textContent=s||'';const e=$('#toast');e.classList.add('show');clearTimeout(tT);tT=setTimeout(()=>e.classList.remove('show'),2800)}
-function quick(id){const p=prod(id);if(!p)return;const dc=p.old>p.price;modal(`<div class="qvw"><img src="${esc(p.img)}" alt="${esc(p.name)}"><div class="pi"><span class="ey">${esc(CATS[p.cat])}</span><h1 style="font-size:34px">${esc(p.name)}</h1><div class="pr ${dc?'dc':''}" style="justify-content:flex-start;font-size:22px;margin:8px 0 14px">${dc?`<s>${fmt(p.old)}</s>`:''}<span class="now">${fmt(p.price)}</span></div><p class="lead">${esc(p.desc)}</p>${p.notes?`<p style="font-size:14px"><b>Tat notaları:</b> ${esc(p.notes)}</p>`:''}<div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><button class="btn gold" data-a="add" data-id="${esc(p.id)}" data-open="1" style="flex:1">Sepete Ekle</button><a class="btn line" href="#urun-${esc(p.id)}">Ürün Detayı</a></div></div></div>`)}
-function doSearch(){const q=lc($('#sq').value.trim());const l=q?live().filter(p=>lc(p.name+' '+CATS[p.cat]+' '+p.notes).includes(q)):live().filter(p=>p.tag==='best');$('#sres').innerHTML=(q?`<p style="grid-column:1/-1;margin:0;font-size:12px;color:var(--mute)">${l.length} sonuç</p>`:'<p style="grid-column:1/-1;margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)">Çok satanlar</p>')+(l.slice(0,8).map(p=>`<a href="#urun-${esc(p.id)}" style="display:block"><div style="overflow:hidden"><img src="${esc(p.img)}" alt="" style="aspect-ratio:1/1;object-fit:cover;width:100%"></div><b style="display:block;font-family:'Cormorant Garamond';font-size:18px;font-weight:500;margin-top:8px;line-height:1.2">${esc(p.name)}</b><span style="font-size:14px">${fmt(p.price)}</span></a>`).join('')||'<p style="color:var(--mute);grid-column:1/-1">Sonuç bulunamadı. Farklı bir kelime deneyin.</p>')}
+function quick(id){const p=prod(id);if(!p)return;const dc=p.old>p.price;modal(`<div class="qvw"><span class="pw"><img src="${esc(p.img)}" alt="${esc(p.name)}"></span><div class="pi"><span class="ey">${esc(CATS[p.cat])}</span><h1 style="font-size:34px">${esc(p.name)}</h1><div class="pr ${dc?'dc':''}" style="justify-content:flex-start;font-size:22px;margin:8px 0 14px">${dc?`<s>${fmt(p.old)}</s>`:''}<span class="now">${fmt(p.price)}</span></div><p class="lead">${esc(p.desc)}</p>${p.notes?`<p style="font-size:14px"><b>Tat notaları:</b> ${esc(p.notes)}</p>`:''}<div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><button class="btn gold" data-a="add" data-id="${esc(p.id)}" data-open="1" style="flex:1">Sepete Ekle</button><a class="btn line" href="#urun-${esc(p.id)}">Ürün Detayı</a></div></div></div>`)}
+function doSearch(){const q=lc($('#sq').value.trim());const l=q?live().filter(p=>lc(p.name+' '+CATS[p.cat]+' '+p.notes).includes(q)):live().filter(p=>p.tag==='best');$('#sres').innerHTML=(q?`<p style="grid-column:1/-1;margin:0;font-size:12px;color:var(--mute)">${l.length} sonuç</p>`:'<p style="grid-column:1/-1;margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)">Çok satanlar</p>')+(l.slice(0,8).map(p=>`<a href="#urun-${esc(p.id)}" style="display:block"><div class="pw" style="overflow:hidden"><img src="${esc(p.img)}" alt="" style="aspect-ratio:1/1;object-fit:cover;width:100%"></div><b style="display:block;font-family:'Cormorant Garamond';font-size:18px;font-weight:500;margin-top:8px;line-height:1.2">${esc(p.name)}</b><span style="font-size:14px">${fmt(p.price)}</span></a>`).join('')||'<p style="color:var(--mute);grid-column:1/-1">Sonuç bulunamadı. Farklı bir kelime deneyin.</p>')}
 
 /* ---------- reveal ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
@@ -1417,7 +1427,7 @@ const A={
   cq:t=>{const c=S.cart[+t.dataset.i];c.qty+= +t.dataset.d;if(c.qty<1)S.cart.splice(+t.dataset.i,1);save();renderCart()},
   crm:t=>{S.cart.splice(+t.dataset.i,1);save();renderCart()},
   coupon:()=>{const v=$('#cpIn').value.trim().toLocaleUpperCase('tr');const c=S.coupons.find(x=>x.code===v&&x.active);S.coupon=c?c.code:null;save();renderCart();toast(null,c?`%${c.pct} indirim uygulandı`:'Kod geçersiz',c?c.code:'Kodu kontrol edip tekrar deneyin')},
-  thumb:t=>{const i=+t.dataset.i;$$('.gl .th button').forEach(b=>b.classList.toggle('on',b===t));const z=$('#zimg'),src=$$('#zoom img')[i].src;z.style.opacity=0;setTimeout(()=>{z.src=src;z.style.opacity=1},160)},
+  thumb:t=>{const i=+t.dataset.i;$$('.gl .th button').forEach(b=>b.classList.toggle('on',b===t));const z=$('#zimg'),src=$$('.gl .th img')[i].src;z.style.opacity=0;setTimeout(()=>{z.src=src;z.style.opacity=1},160)},
   psize:t=>{pdSel.size=+t.dataset.i;$$('#pSize button').forEach(b=>b.classList.toggle('on',b===t));pdPrice()},
   pgrind:t=>{pdSel.grind=+t.dataset.i;$$('#pGrind button').forEach(b=>b.classList.toggle('on',b===t))},
   pq:t=>{pdSel.qty=Math.max(1,pdSel.qty+ +t.dataset.d);$('#pdQ').textContent=pdSel.qty;pdPrice()},

@@ -12,7 +12,7 @@ export function HomeFaq({ tier = "theme-void" }: { tier?: string }) {
 
   return (
     <section id="faq" className={`${tier} py-[var(--space-xl)]`}>
-      <div className="container-editorial grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <ScrollReveal>
           <SectionLabel number="06" label={faq.sectionLabel} />
           <h2 className="text-section font-display mt-6 max-w-md">{faq.headline}</h2>

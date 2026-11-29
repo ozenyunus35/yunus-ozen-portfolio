@@ -36,7 +36,7 @@ export function AboutProfile() {
       />
 
       <section className="theme-void py-[var(--space-xl)]">
-        <div className="container-editorial grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <div className="container-editorial grid grid-cols-1 gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <ScrollReveal>
             <SectionLabel number="01" label={inner.story} />
           </ScrollReveal>
@@ -56,7 +56,7 @@ export function AboutProfile() {
       </section>
 
       <section className="theme-frost py-[var(--space-xl)]">
-        <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <ScrollReveal>
             <SectionLabel number="02" label={inner.milestones} />
           </ScrollReveal>
@@ -81,7 +81,7 @@ export function AboutProfile() {
           <ScrollReveal>
             <SectionLabel number="03" label={inner.glance} />
           </ScrollReveal>
-          <ul className="mt-8 grid gap-4 md:grid-cols-3" role="list">
+          <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3" role="list">
             {about.meta.map((item, i) => (
               <li key={item.label}>
                 <ScrollReveal delay={i * 0.06} className="h-full">
@@ -98,14 +98,14 @@ export function AboutProfile() {
 
       <section className="theme-frost py-[var(--space-xl)]">
         <div className="container-editorial">
-          <ScrollReveal className="grid gap-6 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+          <ScrollReveal className="grid grid-cols-1 gap-6 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
             <SectionLabel number="04" label={inner.stack} />
             <div>
               <h2 className="text-section font-display">{tech.headline}</h2>
               <p className="text-body mt-5 max-w-2xl text-muted-foreground">{tech.intro}</p>
             </div>
           </ScrollReveal>
-          <ul className="mt-10 grid gap-4 md:grid-cols-3" role="list">
+          <ul className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3" role="list">
             {tech.categories.map((category, i) => (
               <li key={category.label}>
                 <ScrollReveal delay={i * 0.06} className="h-full">
@@ -130,7 +130,7 @@ export function AboutProfile() {
       </section>
 
       <section className="theme-void py-[var(--space-xl)]">
-        <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <ScrollReveal>
             <SectionLabel number="05" label={exploring.sectionLabel} />
             <h2 className="text-section font-display mt-6">{exploring.heading}</h2>

@@ -65,9 +65,9 @@ export function Header() {
       )}
     >
       <div className="container-editorial site-bar flex h-16 items-center justify-between gap-6">
-        <Link href={path("/")} className="group -my-2 flex items-center gap-2.5 py-3" aria-label={`${dict.site.name} — Home`}>
+        <Link href={path("/")} className="group -my-2 flex shrink-0 items-center gap-2.5 py-3" aria-label={`${dict.site.name} — Home`}>
           <Logo size={28} />
-          <span className="hidden text-[0.9375rem] font-medium tracking-tight text-foreground sm:inline">
+          <span className="hidden whitespace-nowrap text-[0.9375rem] font-medium tracking-tight text-foreground sm:inline">
             {dict.site.name}
           </span>
         </Link>

@@ -103,7 +103,7 @@ export function HomeProductTour() {
           </div>
 
           <div id="tour-panel" role="tabpanel" aria-labelledby={`tour-tab-${active}`} className="tour-panel mt-6">
-            <div key={active} className="tour-swap grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-0">
+            <div key={active} className="tour-swap grid grid-cols-1 gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-0">
               <div className="flex flex-col justify-between gap-8 p-6 sm:p-8 lg:p-10">
                 <div>
                   {project && <p className="text-meta text-[var(--accent-light)]">{project.industry}</p>}

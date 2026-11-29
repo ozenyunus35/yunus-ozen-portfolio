@@ -25,7 +25,7 @@ export function TallyDemo() {
   return (
     <div ref={ref}>
       <DemoFrame title="tally · invoice INV-2041.pdf">
-        <div className="grid gap-4 sm:grid-cols-[1.1fr_1fr]">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-[1.1fr_1fr]">
           <div className="rounded border border-[var(--line)] bg-[var(--tint)] p-3">
             <p className={cn("font-medium transition-colors duration-500", s >= 1 && "text-[var(--accent-light)]")}>Northwind Outdoor Ltd</p>
             <p className={cn("text-muted-foreground transition-colors duration-500", s >= 1 && "text-[var(--accent-light)]")}>Issued 12 Oct 2026 · Due 11 Nov</p>

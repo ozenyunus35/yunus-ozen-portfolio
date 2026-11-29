@@ -107,7 +107,7 @@ export function WorkIndex() {
           </div>
 
           {view === "grid" ? (
-            <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" role="list">
+            <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3" role="list">
               {visible.map((project, i) => (
                 <li key={`${filter}-${project.slug}`} className="anim-rise" style={{ animationDelay: `${Math.min(i, 6) * 45}ms` }}>
                   <ProjectCard project={project} number={numberOf(project.slug)} showStack />

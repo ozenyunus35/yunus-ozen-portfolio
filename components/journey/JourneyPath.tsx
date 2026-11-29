@@ -48,7 +48,7 @@ export function JourneyPath() {
       />
 
       <section className="theme-frost py-[var(--space-xl)]">
-        <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <ScrollReveal>
             <div className="lg:sticky lg:top-28">
               <SectionLabel number="01" label={inner.milestones} />

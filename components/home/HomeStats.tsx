@@ -20,7 +20,7 @@ export function HomeStats({ stats: built }: { stats: OpenSourceStats }) {
   return (
     <section aria-label={home.statsLabel} className="theme-void pb-[var(--space-lg)] pt-6">
       <div className="container-editorial">
-        <ul className="grid gap-4 md:grid-cols-3" role="list">
+        <ul className="grid grid-cols-1 gap-4 md:grid-cols-3" role="list">
           {items.map((item, i) => (
             <li key={item.label}>
               <ScrollReveal delay={i * 0.07} className="h-full">

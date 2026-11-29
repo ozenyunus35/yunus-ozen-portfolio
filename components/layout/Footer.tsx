@@ -21,7 +21,7 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-[var(--line)] bg-[var(--ink-soft)]">
       <div className="container-editorial py-14 md:py-16">
-        <div className="grid gap-10 md:grid-cols-12 md:gap-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
           <div className="md:col-span-5">
             <p className="flex items-center gap-3">
               <Logo size={32} />

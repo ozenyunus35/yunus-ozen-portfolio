@@ -900,6 +900,10 @@ a:hover > .brand-mark { transform: rotate(-6deg) scale(1.05); }
   animation-direction: var(--dir);
   animation-name: orbit-unspin;
 }
+@media (max-width: 640px) {
+  .orbit { display: none; }
+  .seg { flex-wrap: wrap; border-radius: 1.25rem; overflow-x: visible; }
+}
 .orbit-ring-0 .orbit-pill { border-color: color-mix(in srgb, var(--accent) 40%, var(--line-strong)); }
 .orbit-ring-1 .orbit-pill { border-color: var(--line-strong); }
 .orbit-ring-2 .orbit-pill { border-color: color-mix(in srgb, var(--accent-hot) 40%, var(--line-strong)); }

@@ -35,7 +35,7 @@ export function HomeHero({ marquee, stats: built }: { marquee: string[]; stats: 
       <div className="hero-grid-fade absolute inset-0 -z-10" aria-hidden />
       <ParticleOpening />
 
-      <div className="container-editorial relative grid min-h-[78svh] items-center gap-12 pb-8 pt-28 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+      <div className="container-editorial relative grid grid-cols-1 min-h-[78svh] items-center gap-12 pb-8 pt-28 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
         <div className="min-w-0">
           <p className="anim-fade hero-pill" style={delay(0)}>
             <span className="live-dot" aria-hidden />

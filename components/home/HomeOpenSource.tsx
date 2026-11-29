@@ -25,7 +25,7 @@ export function HomeOpenSource({ stats: built }: { stats: OpenSourceStats }) {
     <section id="open-source" className="scheme-dark relative isolate overflow-hidden py-[var(--space-xl)]">
       <div className="os-glow" aria-hidden />
       <div className="container-editorial">
-        <ScrollReveal className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+        <ScrollReveal className="grid grid-cols-1 gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <div>
             <SectionLabel number="05" label={openSource.sectionLabel} />
             <h2 className="text-section font-display mt-6 max-w-2xl">{openSource.headline}</h2>
@@ -41,7 +41,7 @@ export function HomeOpenSource({ stats: built }: { stats: OpenSourceStats }) {
           </div>
         </ScrollReveal>
 
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" role="list">
+        <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3" role="list">
           {stats.repos.map((item, i) => (
             <li key={item.repo}>
               <ScrollReveal delay={(i % 3) * 0.06} className="h-full">

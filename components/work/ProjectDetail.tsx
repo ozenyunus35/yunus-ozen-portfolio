@@ -125,7 +125,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
       </section>
 
       <section className="theme-void py-[var(--space-xl)]">
-        <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <ScrollReveal>
             <SectionLabel number="01" label={inner.overview} />
           </ScrollReveal>
@@ -139,7 +139,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
         </div>
 
         {study && (
-          <div className="container-editorial mt-[var(--space-lg)] grid gap-4 md:grid-cols-2">
+          <div className="container-editorial mt-[var(--space-lg)] grid grid-cols-1 gap-4 md:grid-cols-2">
             {[
               { label: inner.problem, text: study.problem, n: "A" },
               { label: inner.approach, text: study.approach, n: "B" },
@@ -160,7 +160,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
 
       {study && (
         <section className="theme-frost py-[var(--space-xl)]">
-          <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+          <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
             <ScrollReveal>
               <div className="lg:sticky lg:top-28">
                 <SectionLabel number="02" label={inner.features} />
@@ -206,7 +206,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
 
       {study && (
         <section className="theme-frost py-[var(--space-lg)]">
-          <div className="container-editorial grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+          <div className="container-editorial grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
             <ScrollReveal>
               <SectionLabel number="04" label={inner.quality} />
             </ScrollReveal>
@@ -230,7 +230,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
 
       {demo && (
         <section className="theme-void py-[var(--space-xl)]">
-          <div className="container-editorial grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div className="container-editorial grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <ScrollReveal>
               <SectionLabel number={study ? "05" : "02"} label={inner.seeItWork} />
               <h2 className="text-section font-display mt-6">{dict.live.cards[demo.key].title}</h2>
@@ -247,7 +247,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
       )}
 
       <section className="theme-void py-[var(--space-lg)]">
-        <nav className="container-editorial grid gap-5 md:grid-cols-2" aria-label={inner.moreProjects}>
+        <nav className="container-editorial grid grid-cols-1 gap-5 md:grid-cols-2" aria-label={inner.moreProjects}>
           {[
             { p: prev, label: dict.common.previous, Icon: ArrowLeft },
             { p: next, label: dict.common.next, Icon: ArrowRight },

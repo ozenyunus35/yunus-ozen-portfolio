@@ -21,7 +21,7 @@ export function ComposeForm() {
 
   return (
     <form onSubmit={submit} className="compose">
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div className="field">
           <label htmlFor={`${id}-name`}>{t.name}</label>
           <input id={`${id}-name`} value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" maxLength={80} />
