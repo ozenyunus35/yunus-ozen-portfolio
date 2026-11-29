@@ -133,9 +133,9 @@ nav.mn.shut li.has .mega{opacity:0!important;visibility:hidden!important;transfo
 .hero{position:relative;height:min(80vh,760px);min-height:500px;overflow:hidden;background:var(--black);color:#fff}
 .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.1s ease,visibility 1.1s}
 .slide.on{opacity:1;visibility:visible}
-.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 7s linear}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,60% 50%);transform:scale(1.06);transition:transform 8s linear}
 .slide.on img{transform:scale(1)}
-.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,8,5,.8) 0%,rgba(12,8,5,.45) 45%,rgba(12,8,5,.08) 80%)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,8,5,.78) 0%,rgba(12,8,5,.42) 42%,rgba(12,8,5,0) 72%),linear-gradient(0deg,rgba(12,8,5,.45),rgba(12,8,5,0) 35%)}
 .slide.c::after{background:radial-gradient(ellipse at center,rgba(12,8,5,.6),rgba(12,8,5,.3))}
 .slide .cap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .slide .cap>*{max-width:620px}
@@ -159,7 +159,7 @@ nav.mn.shut li.has .mega{opacity:0!important;visibility:hidden!important;transfo
 .scrl::after{content:"";width:1px;height:46px;background:linear-gradient(#fff,transparent);animation:sl 2s infinite}
 @keyframes sl{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:1060px){.hnav,.scrl{display:none}}
-@media(max-width:760px){.hero{height:calc(100svh - 150px);min-height:460px;max-height:680px}.slide::after,.slide.c::after{background:linear-gradient(0deg,rgba(12,8,5,.88) 8%,rgba(12,8,5,.35) 62%,rgba(12,8,5,.1))}.slide .cap,.slide.c .cap{justify-content:flex-end;padding-bottom:78px;align-items:flex-start;text-align:left}.dots{bottom:30px;left:max(4vw,16px);transform:none}.dots button{width:30px}}
+@media(max-width:760px){.hero{height:calc(100svh - 150px);min-height:460px;max-height:680px}.slide img{height:68%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}.slide::after,.slide.c::after{background:linear-gradient(0deg,rgba(12,8,5,.88) 8%,rgba(12,8,5,.35) 62%,rgba(12,8,5,.1))}.slide .cap,.slide.c .cap{justify-content:flex-end;padding-bottom:78px;align-items:flex-start;text-align:left}.dots{bottom:30px;left:max(4vw,16px);transform:none}.dots button{width:30px}}
 /* usp */
 .usp{background:var(--cream);border-bottom:1px solid var(--line)}
 .usp .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -190,8 +190,8 @@ nav.mn.shut li.has .mega{opacity:0!important;visibility:hidden!important;transfo
 @media(max-width:1200px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}}
 .pc{position:relative;display:flex;flex-direction:column;height:100%}
-.pc .im{position:relative;aspect-ratio:1/1;overflow:hidden;background:#ebebeb;display:block}
-.pc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pc .im{position:relative;aspect-ratio:1/1;overflow:hidden;background:#efe6da;display:block}
+.pc .im img{mix-blend-mode:multiply;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .pc .im img.h{opacity:0}
 @media(hover:hover){.pc:hover .im img.h{opacity:1;transform:scale(1.05)}
 .pc:hover .im img.m{transform:scale(1.05)}}
@@ -321,10 +321,10 @@ footer.ft{background:var(--black);color:#cfc3b5;font-size:14px}
 .pd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:start}
 .gl{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;position:sticky;top:130px}
 .gl .th{display:flex;flex-direction:column;gap:10px}
-.gl .th button{border:1px solid transparent;padding:0;cursor:pointer;background:none;opacity:.55;transition:.25s}.gl .th button:hover{opacity:1}.gl .th button.on{border-color:var(--gold);opacity:1}
-.gl .th img{aspect-ratio:1/1;object-fit:cover}
-.zoom{position:relative;overflow:hidden;aspect-ratio:1/1;background:#ebebeb;cursor:zoom-in}
-.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .2s ease-out,opacity .2s}
+.gl .th button{border:1px solid transparent;padding:0;cursor:pointer;background:#efe6da;opacity:.55;transition:.25s}.gl .th button:hover{opacity:1}.gl .th button.on{border-color:var(--gold);opacity:1}
+.gl .th img{aspect-ratio:1/1;object-fit:cover;mix-blend-mode:multiply}
+.zoom{position:relative;overflow:hidden;aspect-ratio:1/1;background:#efe6da;cursor:zoom-in}
+.zoom img{mix-blend-mode:multiply;width:100%;height:100%;object-fit:cover;transition:transform .2s ease-out,opacity .2s}
 .gdots{display:none}
 @media(max-width:900px){.pd{grid-template-columns:1fr;gap:24px}.gl{position:static;grid-template-columns:1fr}.gl .th{display:none}
  .zoom{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:default;margin-inline:calc(-1 * max(4vw,16px))}.zoom::-webkit-scrollbar{display:none}.zoom img{scroll-snap-align:start;aspect-ratio:1/1;transform:none!important}
@@ -967,7 +967,7 @@ table.at{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
     <details class="fcol" open><summary>Kurumsal</summary><div><h4>Kurumsal</h4><a class="fl" href="#hikayemiz">Hikayemiz</a><a class="fl" href="#toptan">Toptan Satış</a><a class="fl" href="#toptan">Fason Üretim</a><a class="fl" href="#iletisim">İletişim</a><a class="fl" href="#admin">Yönetim Paneli (demo)</a></div></details>
     <details class="fcol" open><summary>Müşteri Hizmetleri</summary><div><h4>Müşteri Hizmetleri</h4><a class="fl" href="#home" data-a="legal">Sipariş Takibi</a><a class="fl" href="#home" data-a="legal">Teslimat ve İade</a><a class="fl" href="#home" data-a="legal">Mesafeli Satış Sözleşmesi</a><a class="fl" href="#home" data-a="legal">KVKK Aydınlatma Metni</a><a class="fl" href="#home" data-a="legal">Çerez Politikası</a></div></details>
   </div>
-  <div class="ftb"><span>© 2026 Telve Kahve Evi · Tasarım önizlemesidir; marka, ürün, fiyat ve sipariş verileri örnektir. Fotoğraflar: Pexels, Unsplash.</span><div class="pay"><span>iyzico</span><span>VISA</span><span>Mastercard</span><span>troy</span></div></div>
+  <div class="ftb"><span>© 2026 Telve Kahve Evi · Tasarım önizlemesidir; marka, ürün, fiyat ve sipariş verileri örnektir. Fotoğraflar: Pexels, Unsplash (Unsplash Lisansı).</span><div class="pay"><span>iyzico</span><span>VISA</span><span>Mastercard</span><span>troy</span></div></div>
 </div></footer>
 
 <nav class="mbar" id="mbar" aria-label="Alt menü">
@@ -1045,7 +1045,7 @@ coupons:[{code:'HOSGELDIN10',pct:10,active:true,used:42,end:'31.12.2026'},{code:
 slides:[
  {img:'hero1',ey:'Geleneksel Türk Kahvesi',title:'Köpüğünden belli olan lezzet',text:'Taze kavrulmuş, ince öğütülmüş Türk kahvesi koleksiyonumuzla tanışın.',btn:'Koleksiyonu Keşfet',link:'turk',style:'gold',center:false,active:true},
  {img:'hero2',ey:'Her gün taze kavrum',title:'Kavrulduğu gün kapınızda',text:'Siparişleriniz küçük partiler halinde kavrulur, aynı gün kargoya verilir.',btn:'Tüm Kahveler',link:'all',style:'light',center:false,active:true},
- {img:'hero3',ey:'Kasım\'a özel',title:'Türk kahvelerinde %15 indirim',text:'30 Kasım\'a kadar tüm Türk kahvesi çeşitlerinde geçerli.',btn:'Fırsatları Gör',link:'turk',style:'gold',center:true,active:true},
+ {img:'hero3',ey:'Kasım\'a özel',title:'Türk kahvelerinde %15 indirim',text:'30 Kasım\'a kadar tüm Türk kahvesi çeşitlerinde geçerli.',btn:'Fırsatları Gör',link:'turk',style:'gold',center:false,active:true},
  {img:'hero4',ey:'Toptan & fason üretim',title:'İşletmeniz için toptan kahve',text:'Kafe, otel, restoran ve marketler için kilogram fiyatı, düzenli sevkiyat ve kendi markanızla üretim.',btn:'Toptan Teklif Al',link:'toptan',style:'gold',center:false,active:true}
 ],
 ann:['{FREE} üzeri siparişlerde ücretsiz kargo','Kasım\'a özel Türk kahvelerinde %15 indirim','İlk siparişe HOSGELDIN10 koduyla %10 indirim','Toptan ve fason üretim için teklif alın'],
@@ -1083,9 +1083,10 @@ function card(p){
 
 /* ---------- hero ---------- */
 let hi=0,hT=null;
+const HPOS={hero1:'60% 50%',hero2:'45% 50%',hero3:'66% 50%',hero4:'62% 50%'};
 function heroRender(){
   const sl=S.slides.filter(s=>s.active);hi=0;
-  $('#slides').innerHTML=sl.map((s,i)=>{const href=s.link==='toptan'?'#toptan':'#urunler';return `<div class="slide ${s.center?'c':''} ${i?'':'on'}"><img src="img/${esc(s.img)}.jpg" alt="" ${i?'loading="lazy"':''}><div class="wrap cap"><span class="ey">${esc(s.ey)}</span><h1>${esc(s.title)}</h1><p>${esc(s.text)}</p><div><a class="btn ${s.style==='light'?'light':'gold'}" href="${href}" ${s.link!=='toptan'?`data-cat="${esc(s.link)}"`:''}>${esc(s.btn)}</a></div></div></div>`}).join('');
+  $('#slides').innerHTML=sl.map((s,i)=>{const href=s.link==='toptan'?'#toptan':'#urunler';return `<div class="slide ${s.center?'c':''} ${i?'':'on'}"><img src="img/${esc(s.img)}.jpg" alt="" style="--op:${esc(HPOS[s.img]||'60% 50%')}" ${i?'loading="lazy"':''}><div class="wrap cap"><span class="ey">${esc(s.ey)}</span><h1>${esc(s.title)}</h1><p>${esc(s.text)}</p><div><a class="btn ${s.style==='light'?'light':'gold'}" href="${href}" ${s.link!=='toptan'?`data-cat="${esc(s.link)}"`:''}>${esc(s.btn)}</a></div></div></div>`}).join('');
   $('#dots').innerHTML=sl.length>1?sl.map((_,i)=>`<button class="${i?'':'on'}" data-a="hdot" data-i="${i}" aria-label="Slayt ${i+1}"><i></i></button>`).join(''):'';
   hStart();
 }
