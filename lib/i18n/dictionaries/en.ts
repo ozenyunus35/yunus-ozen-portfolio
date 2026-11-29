@@ -59,11 +59,11 @@ export const dictionaryEn = {
     name: "Yunus Ozen",
     title: "Yunus Ozen — Software Engineer",
     description:
-      "Software engineer and AI Product Engineer, final-year Software Engineering student. Products I have designed and built, from the first idea to a live release. Based in İzmir, Türkiye.",
+      "Software engineer, final-year Software Engineering student. Products I have designed and built, from the first idea to a live release. Based in İzmir, Türkiye.",
     url: getSiteUrl(),
     locale: "en_US",
     location: "İzmir, Türkiye",
-    role: "Software Engineer · AI Product Engineer",
+    role: "Software Engineer · Full-Stack Developer",
     focus: ["Product Engineering", "Full-Stack Development", "AI Tools"],
     initials: "YO",
     portfolioYear: "2026",
@@ -336,7 +336,7 @@ export const dictionaryEn = {
     headline: ["Product thinking,", "shipped as code."],
     paragraphs: [
       "I'm a final-year Software Engineering student at Fırat University (graduating 2027) and I like owning a product end to end: the problem, the flows, the interface and the code.",
-      "I have worked on a logistics marketplace, an education management panel and a restaurant website, and I build demos of AI support, booking and business tools.",
+      "I have worked on a logistics marketplace, an internal company portal and restaurant websites, and I build demos of AI support, booking and business tools.",
       "I use AI tools such as Claude Code and LLM APIs across the whole cycle, from research and specs to code, tests and release.",
     ],
     focusStatement:
@@ -344,7 +344,7 @@ export const dictionaryEn = {
     meta: [
       { label: "Based In", value: "İzmir, Türkiye" },
       { label: "Education", value: "B.Sc. Software Engineering, Fırat University" },
-      { label: "Focus", value: "AI Product Engineering" },
+      { label: "Focus", value: "Full-Stack Development" },
     ],
     cta: "Links",
   },
@@ -760,7 +760,7 @@ export const dictionaryEn = {
     home: {
       title: "Yunus Ozen — Software Engineer",
       description:
-        "Software engineer and AI Product Engineer. Projects in logistics, AI support, booking and business tools.",
+        "Software engineer. Projects in logistics, AI support, booking and business tools.",
     },
     work: {
       title: "Projects",

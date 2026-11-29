@@ -59,11 +59,11 @@ export const dictionaryTr = {
     name: "Yunus Ozen",
     title: "Yunus Ozen — Yazılım Mühendisi",
     description:
-      "Yazılım mühendisi ve AI Product Engineer, Yazılım Mühendisliği son sınıf öğrencisi. Fikirden canlı ürüne kadar geliştirdiğim projeler. İzmir, Türkiye.",
+      "Yazılım mühendisi, Yazılım Mühendisliği son sınıf öğrencisi. Fikirden canlı ürüne kadar geliştirdiğim projeler. İzmir, Türkiye.",
     url: getSiteUrl(),
     locale: "tr_TR",
     location: "İzmir, Türkiye",
-    role: "Yazılım Mühendisi · AI Product Engineer",
+    role: "Yazılım Mühendisi · Full-Stack Geliştirici",
     focus: ["Ürün Mühendisliği", "Full-Stack Geliştirme", "Yapay Zekâ Araçları"],
     initials: "YO",
     portfolioYear: "2026",
@@ -336,7 +336,7 @@ export const dictionaryTr = {
     headline: ["Ürün düşüncesi,", "koda dönüşmüş hâliyle."],
     paragraphs: [
       "Fırat Üniversitesi Yazılım Mühendisliği son sınıf öğrencisiyim (mezuniyet 2027). Bir ürünü baştan sona sahiplenmeyi seviyorum: problem, akışlar, arayüz ve kod.",
-      "Bir lojistik pazar yeri, bir eğitim yönetim paneli ve bir restoran sitesi üzerinde çalıştım; yapay zekâ destek, randevu ve iş araçları demoları geliştiriyorum.",
+      "Bir lojistik pazar yeri, bir şirket içi portal ve restoran siteleri üzerinde çalıştım; yapay zekâ destek, randevu ve iş araçları demoları geliştiriyorum.",
       "Claude Code ve LLM API'leri gibi yapay zekâ araçlarını araştırmadan koda, teste ve yayına kadar her aşamada kullanıyorum.",
     ],
     focusStatement:
@@ -344,7 +344,7 @@ export const dictionaryTr = {
     meta: [
       { label: "Konum", value: "İzmir, Türkiye" },
       { label: "Eğitim", value: "Yazılım Mühendisliği Lisans, Fırat Üniversitesi" },
-      { label: "Odak", value: "AI Product Engineering" },
+      { label: "Odak", value: "Full-Stack Geliştirme" },
     ],
     cta: "Bağlantılar",
   },
@@ -760,7 +760,7 @@ export const dictionaryTr = {
     home: {
       title: "Yunus Ozen — Yazılım Mühendisi",
       description:
-        "Yazılım mühendisi ve AI Product Engineer. Lojistik, yapay zekâ destek, randevu ve iş araçları projeleri.",
+        "Yazılım mühendisi. Lojistik, yapay zekâ destek, randevu ve iş araçları projeleri.",
     },
     work: {
       title: "Projeler",

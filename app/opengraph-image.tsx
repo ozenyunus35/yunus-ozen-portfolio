@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
             lineHeight: 1.3,
           }}
         >
-          Software Engineer · AI Product Engineer
+          Software Engineer · Full-Stack Developer
         </div>
       </div>
     ),
